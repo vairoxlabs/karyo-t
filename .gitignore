@@ -1,0 +1,24 @@
+# Allowlist: only what is listed here is ever committed
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/src/
+!/scripts/
+!/tests/
+
+# Never, even inside the allowed folders
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+*.tif
+*.tiff
+*.svs
+*.log
+.DS_Store
