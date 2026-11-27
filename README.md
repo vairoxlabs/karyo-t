@@ -6,6 +6,8 @@ A 6M-parameter Vision Transformer, trained from scratch, that detects mitotic fi
 
 Karyo-T is a ViT-Tiny with a convolutional stem, 2D rotary positions, four register tokens instead of a class token, and a multi-level neck that predicts a heatmap of mitosis centres at stride 8. It is trained on MIDOG++ with one tumour type left out, with mined hard negatives, an exponential moving average of the weights and distillation from a same-size CNN, and it is scored once on the tumour type it never saw.
 
+Paper: [diegogrebate.com/research/karyo-t](https://diegogrebate.com/research/karyo-t)
+
 ## Results
 
 Micro F1 on the MIDOG++ test regions of the left-out tumour type, mean ± sd over 3 seeds, each model at the threshold chosen on validation regions of the six training tumours:
@@ -42,7 +44,7 @@ eb78638a6d0e69f2cf58aa2122f7f9387b272b4c32a64b406f4762e258f32ade  karyo-t_human-
 ## Install
 
 ```bash
-git clone <this repository> karyo && cd karyo
+git clone https://github.com/vairoxlabs/karyo-t karyo && cd karyo
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest
